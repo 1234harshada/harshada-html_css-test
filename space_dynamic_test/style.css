@@ -1,0 +1,121 @@
+*{margin:0;padding:0;box-sizing:border-box;font-family:sans-serif}
+
+/* Header */
+.topbar{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:15px 40px;
+  background:#fff;
+  box-shadow:0 2px 5px rgba(0,0,0,0.1);
+}
+.logo{color:#007bff;}
+nav a{
+  margin:0 8px;
+  color:#222;
+  text-decoration:none;
+}
+nav a:hover{color:#ff4d4d;}
+.btn{
+  background:#ff4d4d;
+  color:#fff;
+  border:none;
+  padding:8px 15px;
+  border-radius:4px;
+}
+
+/* Hero */
+.hero{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:80px 10%;
+  background-size:cover;
+  background-position:center;
+  color:#fff;
+}
+.left{width:50%;}
+.tag{color:#ff4d4d;font-size:13px;}
+.hero h1{margin:15px 0;font-size:34px;}
+.blue{color:#00a2ff;}
+.red{color:#ff4d4d;}
+.input-box{display:flex;gap:10px;margin-top:10px;}
+.input-box input{
+  width:60%;padding:10px;border:none;border-radius:20px;
+}
+.input-box button{
+  background:#ff4d4d;color:#fff;border:none;
+  padding:10px 20px;border-radius:20px;
+}
+.right img{width:350px;}
+
+/* Services */
+.service{
+  padding:60px 10%;
+  background:linear-gradient(90deg,#ff4d4d,#ff6a6a);
+}
+.box{
+  display:flex;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:15px;
+}
+.card{
+  background:#fff;
+  color:#222;
+  width:220px;
+  text-align:center;
+  border-radius:10px;
+  padding:20px;
+}
+
+/* About */
+.about{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:80px 10%;
+}
+.about img{width:300px;}
+.text{width:50%;}
+
+/* Contact */
+.contact{
+  display:flex;
+  justify-content:space-between;
+  padding:80px 10%;
+  background:#ff4d4d;
+  color:#fff;
+  border-radius:25px 25px 0 0;
+}
+.contact form{
+  width:40%;
+  background:#fff;
+  padding:25px;
+  border-radius:10px;
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+}
+.contact form input,
+.contact form textarea{
+  padding:10px;
+  border:1px solid #ccc;
+  border-radius:5px;
+}
+.contact form button{
+  background:#007bff;
+  color:white;
+  border:none;
+  padding:10px;
+  border-radius:5px;
+}
+
+/* Footer */
+footer{
+  background:#222;
+  color:#fff;
+  text-align:center;
+  padding:15px;
+  font-size:14px;
+}
